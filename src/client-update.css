@@ -18,9 +18,11 @@
   z-index: -1;
   inset: 0 0 auto;
   height: 430px;
-  background-image: linear-gradient(90deg, #f0f5fb 0%, #f0f5fbcc 24%, transparent 42%, transparent 72%, #f0f5fbee 100%), linear-gradient(0deg, #f0f5fb, transparent 35%), url("/assets/client-update/care-banner.webp");
-  background-size: cover;
-  background-position: center;
+  background-image: linear-gradient(90deg, #f0f5fb 0%, #f0f5fb 24%, #f0f5fbcc 35%, transparent 49%, transparent 72%, #f0f5fbee 95%), linear-gradient(0deg, #f0f5fb, transparent 35%), url("/assets/client-update/care-banner-clean.webp");
+  background-size: 100% 100%, 100% 100%, auto 100%;
+  background-position: center, center, 65% top;
+  background-repeat: no-repeat;
+  mask-image: linear-gradient(90deg, transparent 20%, #000 38%, #000 65%, transparent 80%);
 }
 .services .section-head { min-height: 245px; align-items: start; }
 .services .section-head p { margin-top: 65px; background: #f6f9fcc7; padding: 12px; border-radius: 6px; }
@@ -67,7 +69,7 @@
 }
 @media (max-width: 650px) {
   .services .section-head { min-height: 0; padding-bottom: 120px; }
-  .services::before { height: 410px; background-position: 62% center; }
+  .services::before { height: 410px; background-position: center, center, center bottom; background-size: 100% 100%, 100% 100%, auto 65%; mask-image: linear-gradient(180deg, transparent 28%, #000 65%, transparent 100%); }
   .services .section-head p { background: #f0f5fbea; padding-left: 0; }
   .contact-introduction { min-height: 520px; }
   .contact-building-background { height: 650px; }
