@@ -44,6 +44,9 @@ for (const file of walk("src").filter((name) => name.endsWith(".jsx"))) {
 assert(fs.existsSync("dist/_headers"), "Static host security headers missing");
 assert(fs.existsSync("dist/.htaccess"), "Apache security headers missing");
 assert(fs.existsSync("dist/robots.txt"), "robots.txt missing");
+for (const asset of ["hero-welcome.webp", "care-illustration.png", "foundation-entrance.webp", "care-banner.webp", "first-step-banner.webp", "assistance.webp", "health.webp", "home.webp", "meals.webp", "medicine.webp", "community.webp", "donation-background.mp4", "donation-poster.jpg"]) {
+  assert(fs.existsSync(`dist/assets/client-update/${asset}`), `Missing client revision asset: ${asset}`);
+}
 assert(fs.existsSync("dist/sitemap.xml"), "sitemap.xml missing");
 const media = JSON.parse(fs.readFileSync("src/media.json", "utf8"));
 const previews = JSON.parse(fs.readFileSync("src/image-assets.json", "utf8"));

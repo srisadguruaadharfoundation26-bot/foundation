@@ -1,6 +1,7 @@
 import React, { useState, useRef, useEffect } from "react";
 import { bankDetails } from "../donation";
 import { QR_PATH_DATA } from "../qr-data";
+import DonationBackground from "./DonationBackground";
 
 function SecureDonationQR() {
   const canvasRef = useRef(null);
@@ -100,6 +101,7 @@ export default function DonationSection() {
   }
   return (
     <section className="donate section" id="donate">
+      <DonationBackground />
       <div>
         <span className="eyebrow">A LITTLE KINDNESS GOES A LONG WAY</span>
         <h2>

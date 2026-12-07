@@ -12,6 +12,7 @@ export default function AboutSection({
           <br />
           like <em>belonging.</em>
         </h2>
+        <img className="about-care-illustration" src="assets/client-update/care-illustration.png" alt="A caregiver offering companionship to an elder" width="1140" height="980" loading="lazy" decoding="async" />
       </div>
       <div>
         <p className="lead">

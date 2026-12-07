@@ -3,7 +3,10 @@ import ContactForm from "./ContactForm";
 export default function ContactSection() {
   return (
     <section className="section contact contact-with-form" id="contact-us">
-      <div>
+      <div className="contact-building-background" aria-hidden="true">
+        <img src="assets/client-update/contact-building-background.webp" alt="" width="744" height="475" loading="lazy" decoding="async" />
+      </div>
+      <div className="contact-introduction">
         <span className="eyebrow">LET’S CONNECT</span>
         <h2>
           A conversation is

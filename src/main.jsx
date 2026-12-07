@@ -4,6 +4,7 @@ import { flushSync } from "react-dom";
 import media from "./media.json";
 import "./style.css";
 import "./refinements.css";
+import "./client-update.css";
 
 const links = [
   ["index.html", "Home"],

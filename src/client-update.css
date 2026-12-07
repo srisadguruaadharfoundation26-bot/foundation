@@ -1,0 +1,76 @@
+/* Visual revisions supplied in the client's PDF, December 2026. */
+.about > div:first-child { position: relative; min-height: 410px; }
+.about h2 { position: relative; z-index: 1; max-width: 400px; }
+.about-care-illustration { width: min(84%, 440px); height: auto; margin: -62px 0 0 auto; }
+.contact-with-form { position: relative; isolation: isolate; background: #fff; overflow: hidden; }
+.contact-building-background { position: absolute; inset: 0 auto auto 0; width: 65%; height: min(100%, 800px); z-index: -1; pointer-events: none; }
+.contact-building-background img { position: absolute; bottom: 0; width: 100%; height: auto; object-fit: contain; mask-image: linear-gradient(180deg, transparent 0%, #000 20%, #000 95%, transparent 100%); }
+.contact-building-background::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, transparent 48%, #fff8 73%, #fff 100%), linear-gradient(180deg, #fff 0%, #fffffff5 25%, #ffffffa6 38%, transparent 57%, transparent 92%, #fff 100%); }
+.contact-introduction { position: relative; z-index: 1; min-height: 650px; }
+.contact-introduction h2 { max-width: 520px; }
+.contact-panel .contact-form { background: #f4f6f9f5; }
+.contact-panel .contact-details { background: #ffffffed; }
+.contact-panel { position: relative; z-index: 1; }
+.services { position: relative; isolation: isolate; background: #f0f5fb; }
+.services::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 auto;
+  height: 430px;
+  background-image: linear-gradient(90deg, #f0f5fb 0%, #f0f5fbcc 24%, transparent 42%, transparent 72%, #f0f5fbee 100%), linear-gradient(0deg, #f0f5fb, transparent 35%), url("/assets/client-update/care-banner.webp");
+  background-size: cover;
+  background-position: center;
+}
+.services .section-head { min-height: 245px; align-items: start; }
+.services .section-head p { margin-top: 65px; background: #f6f9fcc7; padding: 12px; border-radius: 6px; }
+.services .cards { position: relative; margin-top: 20px; }
+.first-steps { position: relative; isolation: isolate; background: #f0f5fb; }
+.first-steps::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 auto;
+  height: 380px;
+  background-image: linear-gradient(90deg, #f0f5fb 0%, #f0f5fbef 24%, #f0f5fb66 43%, transparent 65%), linear-gradient(0deg, #f0f5fb, transparent 40%), url("/assets/client-update/first-step-banner.webp");
+  background-size: cover;
+  background-position: center 30%;
+}
+.first-steps .section-head { min-height: 240px; }
+.first-steps .step-card { background: #fffffffa; }
+.support-item-card.support-with-icon { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 0 16px; padding: 24px 20px; align-content: center; }
+.support-card-icon { grid-row: 1 / 3; align-self: center; width: 76px; height: 100px; object-fit: contain; padding-right: 12px; border-right: 1px solid #c6d5e6; }
+.support-with-icon h3 { margin-top: 0; }
+.donate.section { position: relative; isolation: isolate; overflow: hidden; padding-bottom: 82px; }
+.donation-background { position: absolute; inset: 0; z-index: -2; background: #123e73; pointer-events: none; }
+.donation-background video { width: 100%; height: 100%; object-fit: cover; }
+.donate::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, #092a43d9, #123e739e 55%, #123e7366); pointer-events: none; }
+.donate > div:not(.donation-background) { position: relative; }
+.donation-motion-control { position: absolute; left: 6%; bottom: 20px; color: white; font-size: 12px; padding: 8px 14px; border: 1px solid #ffffff70; background: #092a43bf; border-radius: 6px; min-height: 40px; }
+@media (max-width: 1050px) {
+  .services .section-head { min-height: 210px; }
+  .about-care-illustration { margin-top: -20px; width: 100%; }
+}
+@media (max-width: 950px) {
+  .contact-building-background { width: 100%; height: 670px; }
+  .contact-building-background::after { background: linear-gradient(90deg, #ffffff66, transparent 50%, #ffffff66), linear-gradient(180deg, #fff 0%, #fffffff2 17%, #ffffffc7 32%, transparent 55%, transparent 82%, #fff 100%); }
+  .contact-introduction { min-height: 560px; }
+}
+@media (max-width: 760px) {
+  .services::before, .first-steps::before { height: 330px; opacity: 0.5; }
+  .services .section-head { min-height: 220px; }
+  .services .section-head p { margin-top: 0; }
+  .first-steps .section-head { min-height: 200px; }
+  .support-item-card.support-with-icon { grid-template-columns: 70px minmax(0, 1fr); }
+  .about > div:first-child { min-height: 0; }
+  .about-care-illustration { width: min(80%, 340px); margin: -36px 0 0 auto; }
+}
+@media (max-width: 650px) {
+  .services .section-head { min-height: 0; padding-bottom: 120px; }
+  .services::before { height: 410px; background-position: 62% center; }
+  .services .section-head p { background: #f0f5fbea; padding-left: 0; }
+  .contact-introduction { min-height: 520px; }
+  .contact-building-background { height: 650px; }
+  .about-care-illustration { margin-top: -10px; }
+  .donation-motion-control { left: 7%; }
+}

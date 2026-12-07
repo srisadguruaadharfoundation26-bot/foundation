@@ -2,7 +2,7 @@ import React from "react";
 
 export default function FirstStepsSection() {
   return (
-    <section className="section first-steps">
+    <section className="section first-steps" id="first-steps">
       <div className="section-head">
         <div>
           <span className="eyebrow">TAKING THE FIRST STEP</span>
